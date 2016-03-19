@@ -1,0 +1,1 @@
+- Add option properties on BMI calculator
